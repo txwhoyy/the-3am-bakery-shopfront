@@ -24,8 +24,10 @@ street.
 python3 main.py
 ```
 
-Pure standard library (its own raster canvas, stroke font and PNG encoder).
-Writes `entry.png` (600x800) to `$MAKEFUN_OUTPUT_DIR`, or `/output` by default.
+Pure standard library (its own raster canvas, stroke font and PNG encoder) —
+no image library, no assets, every pixel drawn in code. It writes
+`entry.png` (600x800, under 1 MiB) to `$MAKEFUN_OUTPUT_DIR`, or `/output`
+by default, so it runs the same from any working directory.
 
 ---
 
